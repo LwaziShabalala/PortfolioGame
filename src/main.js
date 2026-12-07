@@ -104,10 +104,7 @@ k.scene("main", async () => {
             }
         }
 
-        setCamScale(k)
-
-        adjustCanvasSize(k)
-        setCamScale
+        setCamScale(k);
 
         k.onResize(() => {
             setCamScale(k);
@@ -177,4 +174,4 @@ k.scene("main", async () => {
         });
 });
 
-k.go("main"); 
+k.go("main");
